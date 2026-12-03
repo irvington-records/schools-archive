@@ -3,12 +3,14 @@
 
   python3 build/build.py && npx -y pagefind@1.3.0 --site site
 """
-import hashlib, html, json, os, re, shutil
+import hashlib, html, json, os, re, shutil, sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA, SITE, STATIC = (os.path.join(ROOT, d) for d in ("data", "site", "build/static"))
 SITE_NAME = "Irvington Schools Public Records Archive"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import browse  # noqa: E402
 
 SOURCE_LABEL = {"boarddocs": "BoardDocs", "website": "District website", "wayback": "Internet Archive",
                 "pac": "PTSA PAC minutes", "ief": "Irvington Education Foundation",
@@ -33,7 +35,7 @@ def page(title, body, depth, extra_head=""):
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · {SITE_NAME}</title>
 <link rel="stylesheet" href="{up}static/site.css">{extra_head}</head><body>
 <header class="top"><a class="brand" href="{up}index.html">{SITE_NAME}</a>
-<nav><a href="{up}index.html">Search</a><a href="{up}meetings.html">Meetings</a><a href="{up}about.html">About</a></nav></header>
+<nav><a href="{up}index.html">Search</a><a href="{up}browse.html">Browse</a><a href="{up}meetings.html">Meetings</a><a href="{up}about.html">About</a></nav></header>
 <main>{body}</main>
 <footer>Unofficial, volunteer-run archive of public records. Not affiliated with the Irvington UFSD. <a href="{up}about.html">About &amp; corrections</a></footer>
 </body></html>"""
@@ -50,7 +52,7 @@ def read_text(rel):
     with open(os.path.join(DATA, "text", rel), encoding="utf-8", errors="replace") as f:
         lines = f.read().split("\n")
     head = lines[0] if lines else ""
-    body = lines[1:] if (head.startswith("# SOURCE") or " | http" in head) else lines
+    body = lines[1:] if (head.startswith(("# SOURCE", "SOURCE ")) or " | http" in head) else lines
     return body
 
 
@@ -63,6 +65,32 @@ def paras(lines):
             out.append(" ".join(buf) if len(buf) > 1 and all(len(b) > 60 for b in buf[:-1]) else "\n".join(buf))
             buf = []
     return out
+
+
+FILEISH = re.compile(r"^(default|[^ ]*\.(aspx?|html?|php|cfm|jsp))$", re.I)
+
+
+def display_title(r):
+    """Catalog titles are sometimes just a file name (Wayback 'default.aspx') or empty (BoardDocs policies);
+    the text file's header or body usually has the real one."""
+    t = (r["title"] or "").strip()
+    if r["kind"] == "policy":
+        lines = [l.strip() for l in read_text(r["text"])]
+        def after(label):
+            return next((lines[i + 1] for i, l in enumerate(lines[:-1]) if l == label and lines[i + 1]), "")
+        code, name = after("Code"), after("Title")
+        return f"Policy {code}: {name}" if name and name != code else f"Policy {code} (section index)" if code else t
+    if not t or FILEISH.match(t):
+        with open(os.path.join(DATA, "text", r["text"]), encoding="utf-8", errors="replace") as f:
+            m = re.search(r"\|\s*TITLE:?\s*(.+)$", f.readline().strip())
+        if m and not FILEISH.match(m.group(1).strip()):
+            return m.group(1).strip()
+    return t or os.path.basename(r["id"])
+
+
+def crumb(r, up):
+    href, label = browse.crumb_target(r)
+    return f'<p class="crumbs"><a href="{up}browse.html">Browse</a> › <a href="{up}{href}">{e(label)}</a></p>'
 
 
 def meta_block(r):
@@ -83,8 +111,8 @@ def meta_block(r):
 def doc_page(r):
     depth = slug(r["id"]).count("/") + 1
     body = "".join(f"<p>{e(p)}</p>" for p in paras(read_text(r["text"])))
-    title = r["title"] or os.path.basename(r["id"])
-    return page(title, f'<article><h1 data-pagefind-meta="title">{e(title)}</h1>{meta_block(r)}'
+    title = r["dtitle"]
+    return page(title, f'<article>{crumb(r, "../" * depth)}<h1 data-pagefind-meta="title">{e(title)}</h1>{meta_block(r)}'
                        f'<div data-pagefind-body class="doc">{body}</div></article>', depth)
 
 
@@ -154,8 +182,8 @@ def video_page(r):
     filt = "".join(f'<span hidden data-pagefind-filter="speaker">{e(n)}</span>' for n in sorted(officials))
     if officials:
         gallery = f'<p class="note">Speakers: {e(", ".join(sorted(officials)))}.</p>' + gallery
-    title = r["title"]
-    return page(title, f'<article><h1 data-pagefind-meta="title">{e(title)}</h1>{meta_block(r)}{filt}{warn}{gallery}'
+    title = r["dtitle"]
+    return page(title, f'<article>{crumb(r, up)}<h1 data-pagefind-meta="title">{e(title)}</h1>{meta_block(r)}{filt}{warn}{gallery}'
                        f'<div data-pagefind-body class="transcript">{"".join(h for _, _, h in items)}</div></article>', depth)
 
 
@@ -166,6 +194,8 @@ def main():
     shutil.copytree(STATIC, os.path.join(SITE, "static"))
     shutil.copytree(os.path.join(DATA, "slides"), os.path.join(SITE, "slides"))
     meetings = defaultdict(lambda: {"bd": [], "video": []})
+    for r in rows:
+        r["dtitle"] = display_title(r)
     for r in rows:
         rel = "d/" + slug(r["id"]) + ".html"
         r["href"] = rel
@@ -193,6 +223,7 @@ def main():
             out.append(f'<tr><td class="d">{d}</td><td>{"<br>".join(cells)}</td></tr>')
         out.append("</tbody></table>")
     years = " ".join(f'<a href="#y{y}">{y}</a>' for y in sorted(by_year, reverse=True))
+    browse.build(rows, page, write, SOURCE_LABEL)
     write("meetings.html", page("Board meetings", f'<p class="years">{years}</p>' + "".join(out), 0))
     # home + about
     counts = defaultdict(int)
