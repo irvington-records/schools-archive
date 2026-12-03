@@ -11,7 +11,8 @@ DATA, SITE, STATIC = (os.path.join(ROOT, d) for d in ("data", "site", "build/sta
 SITE_NAME = "Irvington Schools Public Records Archive"
 
 SOURCE_LABEL = {"boarddocs": "BoardDocs", "website": "District website", "wayback": "Internet Archive",
-                "pac": "PTSA PAC minutes", "video": "Board meeting video"}
+                "pac": "PTSA PAC minutes", "ief": "Irvington Education Foundation",
+                "video": "Board meeting video"}
 TYPE_LABEL = {"agenda item": "Agenda item", "attachment": "Attachment", "minutes attachment": "Attachment",
               "minutes": "Minutes", "meeting": "Meeting agenda", "policy": "Policy",
               "meeting video": "Meeting transcript"}
@@ -66,12 +67,12 @@ def paras(lines):
 
 def meta_block(r):
     year = r["date"][:4]
-    src, typ = SOURCE_LABEL[r["coll"]], TYPE_LABEL.get(r["kind"], "Web page" if r["coll"] in ("website", "wayback") else "Document")
-    if r["coll"] in ("website", "wayback") and re.search(r"\.(pdf|docx?|pptx?|xlsx?)(\.txt)?$", r["text"], re.I):
+    src, typ = SOURCE_LABEL[r["coll"]], TYPE_LABEL.get(r["kind"], "Web page" if r["coll"] in ("website", "wayback", "ief") else "Document")
+    if r["coll"] in ("website", "wayback", "ief") and re.search(r"\.(pdf|docx?|pptx?|xlsx?)(\.txt)?$", r["text"], re.I):
         typ = "Document"
     links = [f'<a href="{e(r["url"])}" rel="noopener">View original</a>']
     if r["archive_url"]:
-        links.append(f'<a href="{e(r["archive_url"])}" rel="noopener">{"Archived copy" if r["coll"] == "wayback" else "Internet Archive copy"}</a>')
+        links.append(f'<a href="{e(r["archive_url"])}" rel="noopener">{"Archived copy" if r["coll"] in ("wayback", "ief") else "Internet Archive copy"}</a>')
     filt = (f'<span hidden data-pagefind-filter="source">{e(src)}</span><span hidden data-pagefind-filter="type">{e(typ)}</span>'
             + (f'<span hidden data-pagefind-filter="year">{year}</span>' if year else ""))
     sort = f' data-pagefind-sort="date:{r["date"]}"' if r["date"] else ""
@@ -202,7 +203,7 @@ def main():
     tpl = open(os.path.join(STATIC, "..", "index.tpl.html")).read()
     stats = (f'{counts["boarddocs"]:,} BoardDocs records · {counts["video"]} meeting transcripts with {nslides:,} slides · '
              f'{counts["website"]:,} district website pages &amp; documents · {counts["wayback"]:,} archived pages &amp; documents · '
-             f'{counts["pac"]} PAC minutes · {span}')
+             f'{counts["pac"]} PAC minutes · {counts["ief"]} Education Foundation grant records · {span}')
     write("index.html", page("Search", tpl.replace("{{STATS}}", stats),
                              0, '<link rel="stylesheet" href="pagefind/pagefind-ui.css"><script src="pagefind/pagefind-ui.js"></script>'))
     cfg = json.load(open(os.path.join(ROOT, "build", "site.json")))
