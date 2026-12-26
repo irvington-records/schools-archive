@@ -1,0 +1,714 @@
+2026-12-22 | December 22, 2026 - Regular Meeting | https://www.youtube.com/watch?v=L6h1v0V_fNo
+(slides auto-extracted from 640x360 video; scene>0.08, OCR words>=12, phash<=8; 22 slides from 74 candidate views; RapidOCR (PP-OCR, onnxruntime))
+
+[00:11:33] 00-11-33.png
+Grounded in Our Vision,Plans &StateStandards
+Our instructional philosophy drives how we deploy and evaluate technology acrossK-12.
+The Irvington Way(Portrait ofa Learner)
+Technologyrvesascatalyst forleamerswho are Courageous(ritical thinrs),
+Engaged(dgtlyresonibleclzens）Cellabrative（effectivecommucatorscross
+medums],and Seif-Aware [balanced,reflective decison-maken]
+2026-2029StrategicPlan
+Supports K-12lineracy,Tier1 diferentiatior/MTSS,K5 foundational typing.412
+coding/engineering/Alpyselthyhooludcyicalprormevlat
+Four
+Core
+NYSK-12CS&Digital FluencyStandards
+Anchors
+Requed stwideacross5conceptsmpactsfComputingComputationalThining
+Networks/Systems,CybersecuritOigital Litecy).Designed by NYSED to be integrated
+acress all subjects, not isolited in a standaione computer class.
+Why We Maintaina 1:1Emvironment(2026-2029TechPlan)
+Enuresulsqnss
+accesityf dre IEP04Nnd indvidallinges)
+Access Does Not Mean All-Day Screen Use: Dedicated devices ensure equitable readiness
+when digtaltoos deepen leaming, whilekeeping lids closed whenever print tactile exploration,
+12
+or face-to-face discourse best serves the goal.
+2026-12-2219:42:24
+IrvingtonBoardofEducation
+
+[00:12:43] 00-12-43.png
+Grounded in OurVision,Plans&StateStandards
+Ourinstructional philosophy drives how we deploy and evaluate technology acrossK-12.
+The IrvingtonWay (Portraitofa Learner)
+Technelogyservesas catalyst forleamers who are Courageous （critical thinkers),
+Engageddgtallysoniblectizens）,Collaborative(effective cmmunicatorscross
+mediums),and Self-Aware (balanced, reflective decision-makers).
+2026-2029StrategicPlan
+SupportsK12 lieracy,Tier1 direntiatio/MTSS,K5foundational typing.412
+coding/engineering/Al pathways, healthy school oulture, and cyelical program evaluation.
+Four
+Core
+NYSK-12CS&Digital FluencyStandards
+Anchors
+Requed staewidecross5 concepts(mpacts fComputingComptaonaf Thinking
+Netwerks/Systems, Cybersecurity, Digital Literacy). Designed by NYSED to be integrated
+acress all subjects, not isolated in a standalone computer lass.
+Why We Maintaina 1:1Emvironment(2026-2029TechPlan)
+Ensuesuvrsalstgeqtyfafftinnds
+acoessiblity for diverse leamers (IEP, 504, ENL, and individual learning styles).
+Access Does Not Mean All-Day Screen Use: Dedicated devices ensure equitable readiness
+whendigitaltoolsdeepenlaming.whileeeping lidsciosed wheneverprint tactile exploration
+cr face-to-face discourse best serves the goal.
+2026-12-2219:43:34
+IrvingtonBoardofEducation
+
+[00:13:33] 00-13-33.png
+OUR INSTRUCTIONALFRAMEWORK
+Balanced TechnologyIntegration
+Purposeful&Educator-Guided
+Deployed inntionlly todeepen inquiry.crtionand feedack-pairing
+peasau wapuadepul pue Aouale yuaprgs Buwodl m uoppaup apea eap
+Purposeful&
+Intentional Pedagogical Balance
+Educator-Guided
+Harmonizes print teats, handwriting, tactile work, Iive dialogue, and digital tools
+aooss unilts and disciplinesguided by ourrioular purpese rather than a rigid minute-spit.
+Safe,Vetted&
+ntentional
+DevelopmentallyPaced Fluency
+Transparent
+Pedagogical
+Ecosystems
+Balance
+Scales across NY5 grade bands (K1, 23, 46, 78, 912), blending unplugged
+THE
+IRVINGTON
+problem-sovng in early grades with targeted device skills, keyboarding, coding, and
+ethical Al ltericy.
+WAY
+EquitableAccess&Inclusive Support
+Protects individualiaed tool far assistive communication,differentiation,
+accommodations, and student self-regulation-honoring neurodiversity and
+Equitable Access&
+Developmentally
+varied leaming styles.
+Inclusive
+Paced
+Fluency
+Safe,Vetted&Transparent Ecosystems
+Support
+Uphelds Nrs data privacy, cybersecurity, and cuicular vetting whlle strengthening
+clear, two-way communication with famlles.
+2026-12-2219:44:24
+IrvingtonBoardofEducation
+
+[00:14:31] 00-14-31.png
+StudentAchievement:A Stronger Story Over Time
+Longitudinal results challenge the assumption that technology access inherently lowers academic performance.
+GRADES3-8|MATHEMATICS
+ADVANCEDPLACEMENT
+GRADES3-8ELA
+76% →82%
+75%→88%
+81%
+95%
+2022 average
+2026 average
+2022 average
+2026 average
+Students eaming
+Students eaming
+3+ in 2022
+3+ in 2026
++5.5percentagepoints
++13.0 percentagepoints
+177→264 students earning3+
+The local data shows strong student performance inclusive of purposeful technology use.
+gdelfynesry
+2026-12-2219:45:22
+IrvingtonBoardofEducation
+
+[00:15:16] 00-15-16.png
+Scope,Method,and Data Collection
+Scope
+Reviewing daily classroom habits,developmental
+guardrais,filering,cumulative screen load,and
+Internal
+family transparency within our 1:1 model and
+Data Collection
+NYS standards.
+Monitored device
+WhattheData Measures-and ItsLimits
+activity. platform usage,
+and building-level
+Telemetry captures monitored device
+practices.
+activity-not total offline rigor or
+instructional quality.
+Surveys and forums reflect self-selected
+Community
+Stakeholder
+respondentviews-nota district-wide
+ListeningForums
+Surveys
+consensus or referendum on state standards.
+Qualitative
+Self-reported
+Sound decisions combine these inputs with
+conversations with
+perspectives from
+curriculum goals,academic outcomes,
+participating families
+student,faculty/staff,
+educator expertise,and all students’needs.
+on priorites and
+andfamily
+communication.
+respondents.
+2026-12-2219:46:07
+IrvingtonBoardofEducation
+
+[00:17:04] 00-17-04.png
+Community ListeningForums
+Five MajorThemesFrom the
+Numberot
+ListeningForums
+Attendance Relative
+District
+Forum
+School Level
+toParent/Guardian
+Purpose Matters
+Attendees
+Parents/
+Population
+Guardlans
+Participants noted technoloy used intentionally.
+withs dear initructional purpose and demonstrable value.
+Dows Lane
+841
+25
+2.9%
+Balance Islmportant
+(K~3)
+Participants value traditional leaming experiences,
+hands-on inaitruction, and opportunities for meaningful
+Main Street
+506
+6
+1.1%
+face-to-face interaction.
+(4-5)
+Development Matters
+Middle School
+Paricipants epreed that technology expectations
+693
+31
+4.5%
+3
+should reflect studentsdevelopmentai needs and evolve
+(68)
+appropriately scross grade levels.
+High School
+Transparency Builds Confidence
+830
+0.7%
+6
+(9-12)
+Particip d ter vilty in Irul pcties,
+platform selection, duta priocy, end decision-making.
+Total
+2,050
+68
+3.3%
+Consistency and Oversight Matter
+drtster
+and seg that prte safean oile tecly
+2026-12-2219:47:55
+IrvingtonBoardofEducation
+
+[00:18:04] 00-18-04.png
+Stakeholder Surveys
+Constituency Group
+Total
+Key Demographic Breakdowm
+Grade 3:120 (90%)
+Grades3-5 Students
+366
+Grade 4: 127 (90%): Grade 5: 117 (86%)
+Grade 6: 101 (71%); Grade 7: 127 (98%): Grade 8: 114 (86%)
+Grades6-12 Students
+644
+Grade9:80(63%Grade 10:95(69%:Grade 11:74(57%:Grade 12:53(39%)
+K3: 36 (88%); Grades 45: 22 (86%)
+Classroom Teachers
+124
+Grades 68: 17 (50%); Grades 912: 49 (81%)
+Staff (Clerical,Aides,
+K3: 45 (84%): Grades 45: 20 (67%)
+91
+Assistants,Coaches,
+Grades 612: 26 (50%)
+Counselors, etc.)
+K3:101 (12%)
+Grades 4-5:99 (20%)
+Families
+371
+Grades68:107 (15%)
+Grades 9-12:64 (8%)
+2026-12-2219:48:55
+IrvingtonBoardofEducation
+
+[00:19:12] 00-19-12.png
+WHATWEHEARD:THREESTAKEHOLDERPERSPECTIVES
+00
+STUDENTS|GRADES3-12
+TEACHERS&STAFF
+FAMILIES
+Value technology as a leaning
+Emphasize purposeful
+Favor selective,developmentally
+appropriate use
+tool
+instructional use
+Want balance between digital
+Value professional judgment
+Raise concerns about screen time,
+and flexibility
+attention,and foundational skills
+and print
+Recognize distraction and
+Want to preserve hands-on
+Want greater transparency about
+focus challenges
+learning and interaction
+when and why technology is used
+Support teaching responsible
+Want guidance on responsible
+Seek clearer expectations and
+Al and digital citizenship
+Al professional leaning
+Aluse
+THE COMMON MESSAGE
+Notelminatingtechnologyusingitintentionally,thoughtfully，andinwaysthatstrengthenstudentlearning
+2026-12-2219:50:03
+IrvingtonBoardofEducation
+
+[00:21:00] 00-21-00.png
+Internal Data Collection
+WhatData WasActually Collected?
+When Did the Data
+Collection Occur?
+Actlve Devices
+Total district-managed Oromebooks/dnioes and unique
+&Students
+udent acoount that loggnd actie browsenlp time during Octiober.
+Average active hours per daty among students who logpedin
+Average Dally
+luingnlywnabrwsertbrappisacelyocu
+Sereen Time
+eucluding idle/beckground tabs), alongibe prior-period benchmarks.
+October1-October30
+Distrlet
+Count of unilque web domains accessed in that bullding.
+A ullmonth (21 Instuctional
+Websites
+dayu wih minimal diruptions,
+The averge uf ssctvelying disic devicedurigh
+after the start of the school year.
+24-Hour
+huredP
+Activity Curve
+usage peks during the school day, shether it dps et lunch, and evering acbity.
+Day-by-Day
+The act court cf urige students who used a doict device on eachindvidul
+calndr dtboing comprson eeenrgula schol days
+1 pp  e  p 2)
+Platform-by-
+pessooe dde qas pue agtgas.srg
+gwopnd
+Reach&
+Ho mary uiqu tudents ved each,howany ies a tab ws
+Frequency
+openedhavigated tn, and the average sesson duration.
+2026-12-2219:51:51
+IrvingtonBoardofEducation
+
+[00:22:26] 00-22-26.png
+Average Active Device Use by Timeof Day
+Irvington High School(Grades9-12)
+Irvington Middle School (Grades 6-8)
+200
+Rng175.4
+150
+150
+100
+100
+Myy
+Ag16.4
+05
+50-
+200AA
+HourofDo
+SDOAM
+2026-12-2219:53:17
+IrvingtonBoardofEducation
+
+[00:23:27] 00-23-27.png
+Website Usage
+Top5Websites
+Analysis
+School
+1.Great Minds
+K3 devices remain at school on carts. Nearly all active student
+2.Typing Pal
+Dows Lane
+3.xtrmath.org
+sessions ocour during typical school hours.
+4. 00
+5.Amplify
+1.Great Minds
+Main
+45 devices almost always remain at school on carts. Active
+2.Google Docs
+student usage occurs during typlcal school hours.
+3.Amglity
+Street
+4.DL
+5.First In Math
+1.Google Docs
+During schoolhours,usage centers on Google Docs,Classroom
+2.Google Clasroom
+IMS
+3.
+Google Search
+is drlven by Google Classroom/Docs (homework) alongside
+4.
+Seratch
+non-curricular gaming.
+5.Gmkit and Cool Math Games
+1.Google Docs
+During school hours stadents work across Google Workspace,
+2.Google Classroom
+IHS
+APCassoom，NYTmesand Kami.Aer3:30PM activity shfts
+3.Google Search
+toward independent essay writing (docs.google.com), asslgnment
+4.
+Gmall
+checks (classroom.google.com), and AP/college prep.
+College Board AP Casuroom and Nr Times
+2026-12-2219:54:18
+IrvingtonBoardofEducation
+
+[00:24:37] 00-24-37.png
+Usage Insights:K-12
+Usage at Dows Lane & Main Street is strictly confined to core curriculum
+GradesK-5
+platforms (Great Minds, Typing Pal, Amplify Learning, IXL, First in Math).
+Anstructional
+Recreational games are virtually nonexistent at the elementary level.
+Purpose
+While Google Docs (32.2%) and Google Classroom (15.7%) domlnate, IMS
+Grades6-12
+accounts for 81.3% of all district-wide game/gamified traffic (2,071 of 2,548
+hours). Specifically, Cool Math Games logged 757.9 hours across 130 IMS
+Gaming Activity
+students and World Guessr logged 147.4 hours across IMS students.
+Individual. 612 teachers report modest in-class screen time (52.9% use devices
+less than30 minutes per class,and 83.9%agree or strongly agree their tech use
+Grades6-12
+serves a clear instructionalpurpose).However,when students rotate across 7-8
+Cumulative
+periods,that time aggregates:89.5% of 6-12 students use devices daily,and
+Screen Time
+37.3% report 3 or more hours of total school screen time per day.
+2026-12-2219:55:28
+IrvingtonBoardofEducation
+
+[00:26:56] 00-26-56.png
+5Major Observations
+Monitored elementary device use isrelatively low and primarily
+curriculum-related.
+The increase in student technology use from elementary school to
+middle school hasbeen identifiedasapriorityfor further evaluation
+andpotential action.
+There is a gap in transparency and confidence around what platforms are used,
+3
+why they are used, and how student data is protected.
+Thereis some level of preference for printedmaterials and handwrittem notes,
+balanced with the need to preserve required technology for accessibility,
+communication,and regulation around instructional practices.
+There is a gap between student familiarity and use of Al and teacher
+AI
+preparedness to support students.
+2026-12-2219:57:47
+IrvingtonBoardofEducation
+
+[00:28:25] 00-28-25.png
+EnsuringtheRight Technology&StudentSafety
+Ongoing Practices to Use Trusted,Effective Tools andProtect Our Students
+Review Privacy
+Monitor
+Communicate
+VetPlatforms
+&Security
+Product Changes
+with Stakeholders
+Carefully evaluate and
+Assess data privacy
+Stay informed about
+Keep families, staff,and
+approve digital tools to
+practices,security
+updates,new features,
+thecommunity informed
+ensure they are
+measures, and
+and policy changes to
+about approved tools,
+instructionally valuable,
+compliance with
+ensure continued
+important updates, and
+age-appropriate, and
+district,state,and
+safety,security.and
+best practices for
+aligned to our goals.
+federal requirements.
+appropriate use.
+responsible use.
+2026-12-2219:59:16
+IrvingtonBoardofEducation
+
+[00:29:19] 00-29-19.png
+K-5 Guidelines
+These guidelines were put into place at the start of the2026-2027 schoolyear,communicated to
+all K-5 staff, and are monitored by building administration.
+K-5TECHUSEGUIDELINES
+GUIDING PRINCIPLES
+Students wll not have access to screens during
+Technology use is guided by NYs Computer
+snack time, lunch, recess (indoor and outdeor), and “Brain Breaks.
+Sclence and Digital Fluency Learning
+Priority will be given to books/stories/songs being
+Standards, bullding foundational digital skils.
+read/sung aloud by teachers, not by pre-recorded video/audio.
+Screen time will not be used as a reward or incentive.
+Technology use graduaily bullds comfort
+with digital tools for computer-based
+District approved platforms will not eoxpose students to ads.
+testing (CBT) from Grade 3 omwards.
+Hands-on leeming will be prioritized before screen-based learming.
+Focus remains on non-digital core
+curiculum, physical texts, and handson
+All Chromebooks in K5 will remain in school.
+maniputatives.
+Individualeducationalneedswill be accommodatedwhen necessary.
+2026-12-2220:00:10
+IrvingtonBoardofEducation
+
+[00:31:27] 00-31-27.png
+YearlongAl Studywith Instructional Leaders
+Essential Question:
+How do we prepare students to think,leam,and act responsibly in an Al-present world?
+BookStudy:A/ Literacy inAnyClassbyMattMiller
+Critical Tasls:Development of District AI Philosophy.AI Guidelines,
+and District Media/Al Literacy Benchmarks
+Discussion Topics:
+•Benefits and challenges of Al in education
+Reliablity,acouracy,and potential bias
+•Current limitations and considerations
+Privacy and data safety
++Academic integrity and ethical use
+•Impact on student thinking and leaning
+•High-quality, appropriate uses of Al in learning
+(e.g, cognitive ofoading)
+2026-12-2220:02:18
+IrvingtonBoardofEducation
+
+[00:34:53] 00-34-53.png
+Districtwide Considerations
+Affirm
+Strengthen
+Promote
+888
+Expectations
+Balance
+Supervision
+Tighten supervision of
+Develop and implement
+Examine reductions to device
+6~12 guidelines.
+usage during lunch and recess
+technology when used
+at the 6-12 level (allowing for
+with a substitute teacher.
+Tighten Securlty/web-filtering
+appropriateflexibility based on
+tools to further block
+individual student need).
+non-instructional sites.
+Create consistent districtwide
+Further examine the balance of
+expectations for Chromebooks
+print and digital text at the
+to stay closed and off student
+middle school and high school.
+workspaces when not approved
+by the teacher for appropriate
+instruction.
+2026-12-2220:05:44
+IrvingtonBoardofEducation
+
+[00:35:35] 00-35-35.png
+Ed Tech Transparency Website
+Aparent-facing website that provides clear,accessible information about the
+district'sapproved educationaltechnology tools and thereview process.
+Approval Criteria for Educational Tools
+Technlcal Appreval: Meets district technology
+WhattheWebsiteWill Include
+standards for security reliabiity, and compatibiity.
+A K-12 catalog of approved instructional tools
+Prlivacy Vettling: Complles with student data privacy
+requirements and district policies.
+pueqape.5qpeuefo
+Curriculum Approval: Aligns with district curriculum,
+ A brief description of each tool,its instructional
+Instructional prioriies, and leaming goals.
+purpost, and whether it is a core or supplemental tooL
+Developmental Approprlatenessls suitable for the
+age and developmental needs of the intended students.
+Approval Process: Educational technology tools are
+Website Maintenance: The website will be
+reviewed and approved collaborativelyby the Director of
+maintined by the Directorof Technology
+Technology, the Assistant Superintendent for Curriculum
+andupdated quarterly.
+and Instruction, and Buillding Principals.
+2026-12-2220:06:26
+IrvingtonBoardofEducation
+
+[00:36:56] 00-36-56.png
+Digital Literacy and Al
+2
+AI
+Continue the
+Investin Additional
+Reexamine theK-12
+Developmentof
+Targeted Professional
+DigitalLiteracyScope
+Grade-Band Al Guidelines
+Developmenton Al
+and Sequence
+Provide practical workshops
+Formally communicate the
+Integrate structured,
+on assignment redesign,
+age-appropriate digital and
+district's tiered Al posture to
+academic integrity,and
+medla literacy lessons(covering
+families.
+vetted instructional
+attention/screen habits,online
+applications.
+etquette,privacy,and source
+evaluation) into K-12 curriculum.
+2026-12-2220:07:47
+IrvingtonBoardofEducation
+
+[00:38:26] 00-38-26.png
+WhatWe Have Concluded
+Greater transparency
+Print,hands-on
+The increase in
+K-5 device use is
+techusefrom
+about platforms,
+leaming, and appropriate
+relatively limited
+MSStoMS
+purpose,and
+technology use
+and primarily
+dataprivacy
+shouldremain
+warrants closer
+curriculum-related.
+examination.
+is warranted.
+balanced.
+The local data
+A single approach to
+Furtherreview is needed
+supports strong
+technology use is not
+before makingbroader
+student
+appropriate forevery grade,
+6-12 changes.
+performance.
+classroom,or student.
+2026-12-2220:09:17
+IrvingtonBoardofEducation
+
+[00:39:48] 00-39-48.png
+What Has Been Implemented &What Remains Under Review
+What Remains Under Review
+What Has Been Implemented
+K-5 screen-time guidelines were
+612 technology-use guidelines and student
+put in place since the start of the
+access to non-instructional sites.
+2026-2027 schoolyear,
+communicated to K-5 staff,and
+are monitored by building
+Consistent Chromebook expectations, supervision,
+administration.
+and device use during lunch and recess.
+District instructional leaders have
+The balance of print and digital materials in
+engaged in a yearlong study of
+middle and high school.
+Al literacy and responsible use.
+Grade-band Al guidance, targeted professional
+Ongoing vetting of platforms.
+learning,and the K12 digital literacy scope
+Review of privacy and security.
+and sequence.
+Monitoring of product changes.
+Communication with stakeholders.
+2026-12-2220:10:39
+IrvingtonBoardofEducation
+
+[00:41:38] (frame at 01:12:53) 00-41-38.png
+How Will We Know?
+Evaluating theImpactonStudentLearning
+How WewillGather theEvidence
+WhatWeWill LookFor
+Academic Growth
+Are students continuing to make
+Student
+academic.progress?
+Perfomance Data
+Continued improvement In student achievement
+and deeper understanding.
+Classroom
+Are students engaged, thinking,collaborating,
+Observations
+and participating?
+Instructional Quality
+Purposeful technology use and a balanced mix of
+Focus Groups
+print, digital, and hands-on leaming.
+students on the impact of these changes?
+Intermal
+What do usage patterns and trends tell us about
+Student and Faculty Feedback
+Technology Data
+how technology is being used during the
+Perspectives on the impact of technology on
+(e.g,Securly)
+school day?
+teching and leaning.
+Ongoing Oversight:Thiswork will continue tobeoverseenby the Director of Technology nd the
+Assistant Superintendent for Curriculum and Instruction.
+Board UpdateThe Board of Educationwllbe updated on progress in the late spring
+2026-12-2220:43:44
+IrvingtonBoardofEducation
+
